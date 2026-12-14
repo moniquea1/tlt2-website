@@ -434,6 +434,12 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
 .origin{padding-top:clamp(40px,8vw,64px)}
 }
 .origin-inner blockquote{margin-bottom:24px}
+.sons-text > *:last-child, .imprint-text > *:last-child{margin-bottom:0}
+@media(max-width:860px){
+.sons-text{padding-bottom:34px}
+.imprint-text{padding-bottom:34px}
+.about-cta{padding-top:48px!important;padding-bottom:64px!important}
+}
 .origin-photo{margin:0;border-radius:10px;overflow:hidden;box-shadow:0 22px 50px rgba(26,20,16,.14)}
 .origin-photo img{width:100%;height:auto;display:block}
 .photo-moment{height:clamp(260px,32vw,420px)}
@@ -558,7 +564,7 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
 <!-- ════════════════════════════════════════
      6. CLOSING CTA
 ════════════════════════════════════════ -->
-<section class="fb" style="background:var(--cream-deep);padding:80px clamp(1.25rem,5vw,2.5rem);">
+<section class="fb about-cta" style="background:var(--cream-deep);padding:80px clamp(1.25rem,5vw,2.5rem);">
   <div style="max-width:660px;margin:0 auto;text-align:center;">
     <span style="font-family:var(--font-ui);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:16px;">Take the First Step</span>
     <h2 style="font-family:var(--font-serif);font-size:clamp(26px,3.5vw,42px);color:var(--charcoal);font-weight:400;line-height:1.2;margin-bottom:18px;">This is your chapter.<br><em>Let's begin it together.</em></h2>
