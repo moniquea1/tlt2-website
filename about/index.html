@@ -426,8 +426,14 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
 .about-hero h1 em{font-style:italic;color:var(--rose)}
 .ah-sub{font-family:var(--font-ui);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--text-muted,#7a6e66);margin:0}
 .origin-inner.origin-duo{max-width:1100px;display:grid;grid-template-columns:1.12fr 0.88fr;gap:clamp(30px,5vw,64px);align-items:center;padding-top:0}
-.origin-duo h2{text-wrap:balance}
-.origin-duo blockquote{margin-bottom:22px}
+.origin-inner h2{text-wrap:balance}
+.origin{padding-top:clamp(56px,7vw,96px)}
+.origin-inner{padding-top:0}
+@media(max-width:860px){
+.about-hero{padding-bottom:clamp(26px,4vw,40px)}
+.origin{padding-top:clamp(40px,8vw,64px)}
+}
+.origin-inner blockquote{margin-bottom:24px}
 .origin-photo{margin:0;border-radius:10px;overflow:hidden;box-shadow:0 22px 50px rgba(26,20,16,.14)}
 .origin-photo img{width:100%;height:auto;display:block}
 .photo-moment{height:clamp(260px,32vw,420px)}
@@ -486,7 +492,7 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
 
 <!-- MY STORY — first person, 13 Dec 2026 -->
 <section class="origin fb">
-  <div class="origin-inner origin-duo">
+  <div class="origin-inner">
     <div class="origin-text">
       <span class="label pale">My story</span>
       <h2>I know what I&rsquo;m asking of you, because I <em>asked it of myself first.</em></h2>
@@ -494,9 +500,6 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
       <blockquote>&ldquo;TrueLuvTake2 was created to honor the richness of this stage of life.&rdquo;</blockquote>
       <p>I didn&rsquo;t want to open the doors before the room was ready. The Garden opens when Boston&rsquo;s founding circle is full, not because of a rule, but because connection requires community. You deserve to walk into a room full of possibility.</p>
     </div>
-    <figure class="origin-photo">
-      <img src="/images/monique-writing.jpg" alt="Monique Alem&aacute;n writing in a notebook" loading="lazy" width="900" height="1354">
-    </figure>
   </div>
 </section>
 
@@ -520,7 +523,7 @@ h1,h2,h3 { font-family: var(--font-serif); font-weight: 400; }
   <div class="imprint-inner">
     <div class="imprint-photo">
       <img src="https://assets.cdn.filesafe.space/Qf0pQQODoBLEPfZVAAGo/media/69b828ff5b89c7322ccaf937.jpg"
-           alt="Monique with her mother">
+           alt="Monique Alem&aacute;n with her mother" style="object-position: center 22%;">
       <div class="imprint-photo-overlay"></div>
     </div>
     <div class="imprint-text">
