@@ -405,6 +405,14 @@ body { font-family: var(--san); background: var(--cream); color: var(--char);
 
 #tlt-home .cred-fig{position:sticky;top:112px;align-self:start}
 @media(max-width:900px){#tlt-home .cred-fig{position:static}}
+
+/* FROM THE FOUNDER — consolidated founder letter, 13 Dec 2026 */
+#tlt-home .founder-letter{background:var(--cream)}
+#tlt-home .founder-letter .cred-closer{max-width:820px}
+#tlt-home .founder-letter .cred-closer .cred-close + .cred-close{margin-top:18px!important;font-size:clamp(17px,1.9vw,21px)!important;color:var(--char)!important}
+#tlt-home .founder-letter .cred-cta{display:inline-flex;margin-top:26px}
+#tlt-home .founder-letter .cred-fig{top:184px}
+#tlt-home .proof-bar .pb-item .link-arrow{font-size:10.5px;margin-top:5px;border-bottom-width:1px;align-self:flex-start}
 </style>
 
 <div id="tlt-home">
@@ -442,6 +450,7 @@ body { font-family: var(--san); background: var(--cream); color: var(--char);
       <span class="pb-label">As featured in</span>
       <span class="pb-fact">Quotable Magazine</span>
       <span class="pb-sub">Female Founder Spotlight</span>
+      <a class="link-arrow" href="https://www.trueluvtake2.com/media" target="_blank" rel="noopener">Read the Spotlight &rarr;</a>
     </div>
     <div class="pb-item">
       <span class="pb-label">Speaking</span>
@@ -541,61 +550,6 @@ body { font-family: var(--san); background: var(--cream); color: var(--char);
   </div>
 </section>
 
-<!-- CREDIBILITY (Option B, rebuilt) -->
-<section class="block cred">
-  <div class="wrap">
-    <div class="sec-eyebrow eyebrow">Why I can build this</div>
-    <h2 class="sec-title">I went to Egypt to do <em>my own work.</em></h2>
-
-    <div class="cred-grid">
-      <div class="cred-copy">
-        <p>Not to find love. To find clarity &mdash; a shift in myself, a greater understanding. Forty-three strangers from all over the world, all of us drawn to the same place for our own reasons, and not one of us knowing what we were walking into.</p>
-
-        <p class="cred-pull">I ask everyone here to arrive ready. Egypt is some of how I got there.</p>
-
-        <p>It taught me something I had not expected, too. Forty-four people can be drawn to the same thing and still not be each other&rsquo;s people. <em>Shared interests are not shared readiness.</em> What I was looking for were people whose values and priorities ran close to mine: self-acceptance and gratitude, discernment, a practice of stillness, an open heart, and a real appetite for their own happiness. <strong>That is the room TrueLuvTake2 is building.</strong></p>
-
-        <p>Before this I spent three decades on the two halves of this problem. For twenty years I sat on the senior leadership teams of hospital systems, and the work was relationship building &mdash; trust between an institution and its community, between physicians and the people they treat, between a staff and its board. In between, I started, owned and ran my own restaurant.</p>
-
-        <p>Then I led the national teams that placed C-suite executives into large health systems. Tens of millions of dollars in search, and the same question beneath every one: <em>is this the right person?</em></p>
-
-        <p class="cred-pull">Trust in one career. High-stakes matching in the other.</p>
-
-        <p>The care we bring to that question at work is more rigorous than anything we are offered for love. I couldn&rsquo;t unsee it.</p>
-
-      </div>
-      <figure class="cred-fig">
-        <a href="https://www.trueluvtake2.com/media" target="_blank" rel="noopener"><img src="/images/quotable-cover-clean.jpg" alt="Quotable Magazine cover featuring Monique Alem&aacute;n"></a>
-      </figure>
-    </div>
-
-    <div class="cred-closer">
-      <p class="cred-close">I am also my own customer. Over 50, in Greater Boston, building what I couldn&rsquo;t find.</p>
-      <p class="cred-sig">&mdash; Monique Alem&aacute;n, Founder</p>
-    </div>
-
-    <div class="cred-proof">
-      <div class="cp">
-        <span class="cp-label">Featured in</span>
-        <p class="cp-body">Quotable Magazine, <em>Female Founder Spotlight</em> &mdash; on people-first love after 50.</p>
-        <a class="link-arrow" href="https://www.trueluvtake2.com/media" target="_blank" rel="noopener">Read the Spotlight &rarr;</a>
-      </div>
-      <div class="cp">
-        <span class="cp-label">On stage</span>
-        <img class="cp-img" src="/images/monique-at-the-mic.jpg" alt="Monique Alem&aacute;n speaking with a microphone" loading="lazy">
-        <p class="cp-body"><em>Nobody Does This Alone</em> &mdash; New Beginnings, 5 October 2026.<br><em>A Mirror, Not an Algorithm</em> &mdash; Amelia&rsquo;s, Stoughton, 10 November 2026.</p>
-      </div>
-      <div class="cp">
-        <span class="cp-label">Original research</span>
-        <p class="cp-body">Hours of conversation with men and women over 50 across the country. Built from what they said, not from assumptions about them.</p>
-      </div>
-      <div class="cp">
-        <span class="cp-label">Lovespan</span>
-        <p class="cp-body">Her term for the part of longevity nobody was naming: companionship as a health outcome, not a luxury.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- FIVE ELEMENTS -->
 <section class="block elements">
@@ -614,19 +568,36 @@ body { font-family: var(--san); background: var(--cream); color: var(--char);
   </div>
 </section>
 
-<!-- MEET THE FOUNDER -->
-<section class="block founder">
-  <div class="wrap founder-grid">
-    <div class="portrait"><img src="/images/founder-monique-sons.jpg" alt="Monique Alemán with her two sons"></div>
-    <div>
-      <div class="eyebrow" style="margin-bottom:14px">Our founder</div>
-      <h2>A full life, fully lived, and the clarity that comes from it.</h2>
-      <p>By this stage of life, it was never about having more choices. It is about recognizing the right ones, and the quiet confidence that comes from knowing the difference.</p>
-      <p>The people who know and love you do the searching, bringing forward only the introductions that truly deserve your attention. You are free to focus on what matters most: recognizing the connection that feels right.</p>
-      <p>I couldn't find anything that worked this way, so I built it. My sons are part of this journey. My history is part of my story. And my heart, after everything, is still open.</p>
-      <p class="sig">If any of that sounds familiar, you're in the right place.</p>
-      <p class="signame">Monique Alem&aacute;n, Founder</p>
-      <a class="btn btn-ghost" href="https://www.trueluvtake2.com/about">Meet Monique &rarr;</a>
+<!-- FROM THE FOUNDER (consolidated 13 Dec 2026) -->
+<section class="block cred founder-letter">
+  <div class="wrap">
+    <div class="sec-eyebrow eyebrow">From the founder</div>
+    <h2 class="sec-title">Whatever ended, the love in you <em>didn&rsquo;t.</em></h2>
+
+    <div class="cred-grid">
+      <div class="cred-copy">
+        <p>Not when the marriage ended. Not when the relationship did. Not even when the person beside you was gone. What ended was a chapter. Not your capacity to love, and not your right to begin again.</p>
+
+        <p>And yet the way we&rsquo;re told to find love now was built for people half our age: a swipe, a stranger, a whole life flattened into one paragraph and a well-lit selfie.</p>
+
+        <p class="cred-pull">I wasn&rsquo;t interested.</p>
+
+        <p>Standing on my own has never been my problem; I&rsquo;ve done that my whole life. The braver thing was admitting I was whole, and I was ready. Ready to soften. Ready to receive as much as I give. Ready to be met. That kind of reciprocity only real trust makes possible. And yes, I still wanted the romance, the laughter, the ease. I wanted love again. Fully. Not someday. Now.</p>
+
+        <p>Here&rsquo;s what gave me the nerve to build something. For years I placed high-end executives into C-suite roles: months of references, real diligence, a small fortune, a room full of people asking one question, <em>is this the right person?</em> We&rsquo;ll pour all of that into filling a seat in a company, then choose a life partner over one dinner. That always struck me as a little backwards.</p>
+
+        <p>So I built the thing I couldn&rsquo;t find: a community for open-hearted people ready for new connection, and maybe love, where the people who love you do the looking, not a screen full of strangers. I&rsquo;m my own first customer: over fifty, in Greater Boston, looking for exactly what I&rsquo;m building.</p>
+      </div>
+      <figure class="cred-fig">
+        <img src="/images/founder-monique-sons.jpg" alt="Monique Alem&aacute;n with her two sons" loading="lazy">
+      </figure>
+    </div>
+
+    <div class="cred-closer">
+      <p class="cred-close">We take love seriously here. Ourselves, not so much.</p>
+      <p class="cred-close">If any of that sounds like you, you&rsquo;re already in the right place.</p>
+      <p class="cred-sig">&mdash; Monique Alem&aacute;n, Founder</p>
+      <a class="btn btn-ghost cred-cta" href="https://www.trueluvtake2.com/about">Meet Monique &rarr;</a>
     </div>
   </div>
 </section>
